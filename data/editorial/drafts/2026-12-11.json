@@ -1,0 +1,205 @@
+{
+  "format": "CUPOLA_DAILY_EDITORIAL_DRAFT_V1",
+  "day": "2026-12-11",
+  "routeCandidate": "/earth/daily/2026-12-11",
+  "pageStatus": "DRAFT_ONLY",
+  "indexApproved": false,
+  "publishApprovedAt": null,
+  "screenshotManifestKey": null,
+  "editorial": {
+    "narrative": null,
+    "modelUsed": null,
+    "editorialStatus": "source-incomplete",
+    "reviewRequired": true,
+    "reason": "requires at least five dated facts from two independent source feeds"
+  },
+  "ledger": {
+    "schemaVersion": 1,
+    "day": "2026-12-11",
+    "periodStart": "2026-12-11T00:00:00.000Z",
+    "periodEndExclusive": "2026-12-12T00:00:00.000Z",
+    "compiledAt": "2026-12-12T15:33:08.867Z",
+    "digest": "4b1c1d86727c8ea591c9c79bd31e3ba0c3329ab236ebd9a96c654f9ecd0ddcd9",
+    "origin": "https://cupola.earth",
+    "title": "Earth on December 11, 2026",
+    "facts": [
+      {
+        "id": "usgs:us7000u5ly",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-11T15:53:29.259Z",
+        "headline": "M5.0 earthquake — 104 km E of Tomioka, Japan",
+        "explanation": "USGS reported a magnitude 5.0 earthquake at 2026-12-11T15:53:29.259Z with a reported depth of 29.6 km.",
+        "latitude": 37.2411,
+        "longitude": 142.1856,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ly",
+        "measurements": {
+          "magnitude": 5,
+          "depthKm": 29.626
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:aka2026ympqjz",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-11T16:02:42.973Z",
+        "headline": "M4.0 earthquake — Rat Islands, Aleutian Islands, Alaska",
+        "explanation": "USGS reported a magnitude 4.0 earthquake at 2026-12-11T16:02:42.973Z with a reported depth of 13.3 km.",
+        "latitude": 51.588,
+        "longitude": 177.198,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ympqjz",
+        "measurements": {
+          "magnitude": 4,
+          "depthKm": 13.3
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:aka2026ympvat",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-11T16:08:15.274Z",
+        "headline": "M3.6 earthquake — 234 km WSW of Adak, Alaska",
+        "explanation": "USGS reported a magnitude 3.6 earthquake at 2026-12-11T16:08:15.274Z with a reported depth of 4.3 km.",
+        "latitude": 51.493,
+        "longitude": -179.974,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ympvat",
+        "measurements": {
+          "magnitude": 3.6,
+          "depthKm": 4.3
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u5m4",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-11T16:24:55.582Z",
+        "headline": "M4.9 earthquake — 120 km SSE of Sarangani, Philippines",
+        "explanation": "USGS reported a magnitude 4.9 earthquake at 2026-12-11T16:24:55.582Z with a reported depth of 88.8 km.",
+        "latitude": 4.3731,
+        "longitude": 125.8271,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5m4",
+        "measurements": {
+          "magnitude": 4.9,
+          "depthKm": 88.826
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u5p8",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-11T19:02:14.164Z",
+        "headline": "M4.7 earthquake — 145 km S of Isangel, Vanuatu",
+        "explanation": "USGS reported a magnitude 4.7 earthquake at 2026-12-11T19:02:14.164Z with a reported depth of 35.0 km.",
+        "latitude": -20.8535,
+        "longitude": 169.231,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5p8",
+        "measurements": {
+          "magnitude": 4.7,
+          "depthKm": 35
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u5pa",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-11T19:14:57.393Z",
+        "headline": "M4.4 earthquake — 74 km NNE of Maketu, New Zealand",
+        "explanation": "USGS reported a magnitude 4.4 earthquake at 2026-12-11T19:14:57.393Z with a reported depth of 229.0 km.",
+        "latitude": -37.1473,
+        "longitude": 176.7889,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5pa",
+        "measurements": {
+          "magnitude": 4.4,
+          "depthKm": 229.032
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u5pp",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-11T19:44:37.487Z",
+        "headline": "M4.1 earthquake — 289 km ESE of Attu Station, Alaska",
+        "explanation": "USGS reported a magnitude 4.1 earthquake at 2026-12-11T19:44:37.487Z with a reported depth of 52.4 km.",
+        "latitude": 51.642,
+        "longitude": 176.9357,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5pp",
+        "measurements": {
+          "magnitude": 4.1,
+          "depthKm": 52.376
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u5rf",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-11T23:26:56.881Z",
+        "headline": "M3.8 earthquake — 29 km NNW of Valparaíso, Chile",
+        "explanation": "USGS reported a magnitude 3.8 earthquake at 2026-12-11T23:26:56.881Z with a reported depth of 30.1 km.",
+        "latitude": -32.786,
+        "longitude": -71.7427,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5rf",
+        "measurements": {
+          "magnitude": 3.8,
+          "depthKm": 30.051
+        },
+        "dataMode": "observed"
+      }
+    ],
+    "sources": [
+      {
+        "id": "earthquakes",
+        "name": "USGS Earthquake Hazards Program",
+        "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson",
+        "coverage": "Selected M2.5+ earthquakes from the time-limited USGS feed; NOT a global census.",
+        "asOf": "2026-12-12T15:32:46.000Z",
+        "lagMinutes": 0,
+        "mode": "USGS_VERIFIED_GEOJSON",
+        "verifiedSelectedFacts": 8,
+        "limitations": "Largest eight eligible verified events, not total daily global earthquakes."
+      },
+      {
+        "id": "storms",
+        "name": "NOAA National Hurricane Center",
+        "url": "https://www.nhc.noaa.gov/",
+        "coverage": "NHC tropical cyclone advisories only; not all global ocean basins.",
+        "asOf": "2026-12-12T15:33:09.824Z",
+        "lagMinutes": 0,
+        "mode": "NOAA_NHC_ADVISORY",
+        "verifiedSelectedFacts": 0
+      },
+      {
+        "id": "wildfires",
+        "name": "NASA FIRMS / GDACS / NASA EONET",
+        "url": "https://firms.modaps.eosdis.nasa.gov/",
+        "coverage": "VIIRS thermal detections or reported incidents depending on available mode; NOT confirmed worldwide fire counts.",
+        "asOf": "2026-12-12T15:33:18.269Z",
+        "lagMinutes": 0,
+        "mode": "incident-report",
+        "verifiedSelectedFacts": 0,
+        "limitations": "Incident reporting; not instrument measurements."
+      }
+    ],
+    "unavailableSources": [
+      "aurora"
+    ],
+    "coverageNote": "Selected verified source observations and reports, not a full global census. Times are UTC.",
+    "quality": {
+      "facts": 8,
+      "independentSources": 1,
+      "enoughForDraft": true,
+      "eligibleForEditorialReview": false,
+      "indexApproved": false,
+      "reasons": [
+        "insufficient-independent-source-diversity"
+      ]
+    }
+  },
+  "disclosure": "All observation, model, forecast and render timestamps are distinct. This draft is NOT a globally exhaustive daily Earth census."
+}
