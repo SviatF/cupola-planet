@@ -1,0 +1,205 @@
+{
+  "format": "CUPOLA_DAILY_EDITORIAL_DRAFT_V1",
+  "day": "2026-12-18",
+  "routeCandidate": "/earth/daily/2026-12-18",
+  "pageStatus": "DRAFT_ONLY",
+  "indexApproved": false,
+  "publishApprovedAt": null,
+  "screenshotManifestKey": null,
+  "editorial": {
+    "narrative": null,
+    "modelUsed": null,
+    "editorialStatus": "source-incomplete",
+    "reviewRequired": true,
+    "reason": "requires at least five dated facts from two independent source feeds"
+  },
+  "ledger": {
+    "schemaVersion": 1,
+    "day": "2026-12-18",
+    "periodStart": "2026-12-18T00:00:00.000Z",
+    "periodEndExclusive": "2026-12-19T00:00:00.000Z",
+    "compiledAt": "2026-12-19T06:07:41.606Z",
+    "digest": "936a281e8a2dfdcc863b6d1a026f853e651594b7a646d4aeaa9908477e6faed4",
+    "origin": "https://cupola.earth",
+    "title": "Earth on December 18, 2026",
+    "facts": [
+      {
+        "id": "usgs:us7000u6yx",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-18T07:06:48.168Z",
+        "headline": "M5.9 earthquake — 76 km SSW of Ende, Indonesia",
+        "explanation": "USGS reported a magnitude 5.9 earthquake at 2026-12-18T07:06:48.168Z with a reported depth of 104.5 km.",
+        "latitude": -9.4871,
+        "longitude": 121.3981,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
+        "measurements": {
+          "magnitude": 5.9,
+          "depthKm": 104.467
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u727",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-18T12:54:45.853Z",
+        "headline": "M7.1 earthquake — East of Hokkaido, Japan",
+        "explanation": "USGS reported a magnitude 7.1 earthquake at 2026-12-18T12:54:45.853Z with a reported depth of 79.7 km.",
+        "latitude": 44.0264,
+        "longitude": 147.6085,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+        "measurements": {
+          "magnitude": 7.1,
+          "depthKm": 79.744
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u75e",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-18T19:42:55.555Z",
+        "headline": "M5.5 earthquake — central Mid-Atlantic Ridge",
+        "explanation": "USGS reported a magnitude 5.5 earthquake at 2026-12-18T19:42:55.555Z with a reported depth of 10.0 km.",
+        "latitude": 0.6797,
+        "longitude": -26.5235,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e",
+        "measurements": {
+          "magnitude": 5.5,
+          "depthKm": 10
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u76d",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-18T22:11:23.794Z",
+        "headline": "M5.0 earthquake — 57 km WSW of Puerto Madero, Mexico",
+        "explanation": "USGS reported a magnitude 5.0 earthquake at 2026-12-18T22:11:23.794Z with a reported depth of 86.1 km.",
+        "latitude": 14.553,
+        "longitude": -92.9272,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d",
+        "measurements": {
+          "magnitude": 5,
+          "depthKm": 86.06
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u76p",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-18T22:28:12.078Z",
+        "headline": "M5.6 earthquake — 244 km N of Saipan, Northern Mariana Islands",
+        "explanation": "USGS reported a magnitude 5.6 earthquake at 2026-12-18T22:28:12.078Z with a reported depth of 112.6 km.",
+        "latitude": 17.4092,
+        "longitude": 145.9585,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
+        "measurements": {
+          "magnitude": 5.6,
+          "depthKm": 112.588
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u76t",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-18T22:38:17.823Z",
+        "headline": "M5.1 earthquake — 100 km W of El Aguilar, Argentina",
+        "explanation": "USGS reported a magnitude 5.1 earthquake at 2026-12-18T22:38:17.823Z with a reported depth of 202.8 km.",
+        "latitude": -23.1934,
+        "longitude": -66.6654,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t",
+        "measurements": {
+          "magnitude": 5.1,
+          "depthKm": 202.816
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u775",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-18T23:00:13.875Z",
+        "headline": "M5.0 earthquake — central Mid-Atlantic Ridge",
+        "explanation": "USGS reported a magnitude 5.0 earthquake at 2026-12-18T23:00:13.875Z with a reported depth of 10.0 km.",
+        "latitude": 1.0695,
+        "longitude": -26.4298,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u775",
+        "measurements": {
+          "magnitude": 5,
+          "depthKm": 10
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u77a",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-18T23:21:32.707Z",
+        "headline": "M4.9 earthquake — 17 km WSW of Charikar, Afghanistan",
+        "explanation": "USGS reported a magnitude 4.9 earthquake at 2026-12-18T23:21:32.707Z with a reported depth of 10.0 km.",
+        "latitude": 34.9484,
+        "longitude": 69.0005,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a",
+        "measurements": {
+          "magnitude": 4.9,
+          "depthKm": 10
+        },
+        "dataMode": "observed"
+      }
+    ],
+    "sources": [
+      {
+        "id": "earthquakes",
+        "name": "USGS Earthquake Hazards Program",
+        "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson",
+        "coverage": "Selected M2.5+ earthquakes from the time-limited USGS feed; NOT a global census.",
+        "asOf": "2026-12-19T06:07:15.000Z",
+        "lagMinutes": 0,
+        "mode": "USGS_VERIFIED_GEOJSON",
+        "verifiedSelectedFacts": 8,
+        "limitations": "Largest eight eligible verified events, not total daily global earthquakes."
+      },
+      {
+        "id": "storms",
+        "name": "NOAA National Hurricane Center",
+        "url": "https://www.nhc.noaa.gov/",
+        "coverage": "NHC tropical cyclone advisories only; not all global ocean basins.",
+        "asOf": "2026-12-19T06:07:43.816Z",
+        "lagMinutes": 0,
+        "mode": "NOAA_NHC_ADVISORY",
+        "verifiedSelectedFacts": 0
+      },
+      {
+        "id": "wildfires",
+        "name": "NASA FIRMS / GDACS / NASA EONET",
+        "url": "https://firms.modaps.eosdis.nasa.gov/",
+        "coverage": "VIIRS thermal detections or reported incidents depending on available mode; NOT confirmed worldwide fire counts.",
+        "asOf": "2026-12-19T06:07:54.539Z",
+        "lagMinutes": 0,
+        "mode": "incident-report",
+        "verifiedSelectedFacts": 0,
+        "limitations": "Incident reporting; not instrument measurements."
+      }
+    ],
+    "unavailableSources": [
+      "aurora"
+    ],
+    "coverageNote": "Selected verified source observations and reports, not a full global census. Times are UTC.",
+    "quality": {
+      "facts": 8,
+      "independentSources": 1,
+      "enoughForDraft": true,
+      "eligibleForEditorialReview": false,
+      "indexApproved": false,
+      "reasons": [
+        "insufficient-independent-source-diversity"
+      ]
+    }
+  },
+  "disclosure": "All observation, model, forecast and render timestamps are distinct. This draft is NOT a globally exhaustive daily Earth census."
+}
