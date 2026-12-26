@@ -1,0 +1,205 @@
+{
+  "format": "CUPOLA_DAILY_EDITORIAL_DRAFT_V1",
+  "day": "2026-12-25",
+  "routeCandidate": "/earth/daily/2026-12-25",
+  "pageStatus": "DRAFT_ONLY",
+  "indexApproved": false,
+  "publishApprovedAt": null,
+  "screenshotManifestKey": null,
+  "editorial": {
+    "narrative": null,
+    "modelUsed": null,
+    "editorialStatus": "source-incomplete",
+    "reviewRequired": true,
+    "reason": "requires at least five dated facts from two independent source feeds"
+  },
+  "ledger": {
+    "schemaVersion": 1,
+    "day": "2026-12-25",
+    "periodStart": "2026-12-25T00:00:00.000Z",
+    "periodEndExclusive": "2026-12-26T00:00:00.000Z",
+    "compiledAt": "2026-12-26T07:12:37.090Z",
+    "digest": "d96d8c3e9d11687e24dd555df685a217b73fda50b1ebd5e720608ffd4aa33578",
+    "origin": "https://cupola.earth",
+    "title": "Earth on December 25, 2026",
+    "facts": [
+      {
+        "id": "usgs:us7000u8fm",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-25T08:26:37.205Z",
+        "headline": "M4.4 earthquake — 117 km NNW of Hirara, Japan",
+        "explanation": "USGS reported a magnitude 4.4 earthquake at 2026-12-25T08:26:37.205Z with a reported depth of 10.0 km.",
+        "latitude": 25.7479,
+        "longitude": 124.7601,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fm",
+        "measurements": {
+          "magnitude": 4.4,
+          "depthKm": 10
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u8fv",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-25T09:16:36.739Z",
+        "headline": "M5.1 earthquake — 173 km ESE of Gizo, Solomon Islands",
+        "explanation": "USGS reported a magnitude 5.1 earthquake at 2026-12-25T09:16:36.739Z with a reported depth of 10.0 km.",
+        "latitude": -8.9773,
+        "longitude": 158.1527,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fv",
+        "measurements": {
+          "magnitude": 5.1,
+          "depthKm": 10
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u8gw",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-25T11:45:56.417Z",
+        "headline": "M5.0 earthquake — South Sandwich Islands region",
+        "explanation": "USGS reported a magnitude 5.0 earthquake at 2026-12-25T11:45:56.417Z with a reported depth of 114.6 km.",
+        "latitude": -56.0527,
+        "longitude": -27.7758,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gw",
+        "measurements": {
+          "magnitude": 5,
+          "depthKm": 114.591
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u8hq",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-25T14:46:42.817Z",
+        "headline": "M4.5 earthquake — 74 km E of Kyzyl-Eshme, Kyrgyzstan",
+        "explanation": "USGS reported a magnitude 4.5 earthquake at 2026-12-25T14:46:42.817Z with a reported depth of 10.0 km.",
+        "latitude": 39.5516,
+        "longitude": 73.1362,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8hq",
+        "measurements": {
+          "magnitude": 4.5,
+          "depthKm": 10
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u8i2",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-25T15:18:16.354Z",
+        "headline": "M4.9 earthquake — 135 km SW of Puerto Madero, Mexico",
+        "explanation": "USGS reported a magnitude 4.9 earthquake at 2026-12-25T15:18:16.354Z with a reported depth of 10.0 km.",
+        "latitude": 13.787,
+        "longitude": -93.2365,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2",
+        "measurements": {
+          "magnitude": 4.9,
+          "depthKm": 10
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u8jq",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-25T21:24:15.348Z",
+        "headline": "M4.4 earthquake — 230 km E of Levuka, Fiji",
+        "explanation": "USGS reported a magnitude 4.4 earthquake at 2026-12-25T21:24:15.348Z with a reported depth of 598.8 km.",
+        "latitude": -17.9279,
+        "longitude": -178.5141,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jq",
+        "measurements": {
+          "magnitude": 4.4,
+          "depthKm": 598.784
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u8jv",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-25T21:52:23.612Z",
+        "headline": "M5.5 earthquake — 199 km N of Palu, Indonesia",
+        "explanation": "USGS reported a magnitude 5.5 earthquake at 2026-12-25T21:52:23.612Z with a reported depth of 35.0 km.",
+        "latitude": 0.8933,
+        "longitude": 119.93,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
+        "measurements": {
+          "magnitude": 5.5,
+          "depthKm": 35
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u8k5",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2026-12-25T22:33:18.042Z",
+        "headline": "M4.4 earthquake — 280 km ESE of Attu Station, Alaska",
+        "explanation": "USGS reported a magnitude 4.4 earthquake at 2026-12-25T22:33:18.042Z with a reported depth of 10.0 km.",
+        "latitude": 51.7232,
+        "longitude": 176.8662,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8k5",
+        "measurements": {
+          "magnitude": 4.4,
+          "depthKm": 10
+        },
+        "dataMode": "observed"
+      }
+    ],
+    "sources": [
+      {
+        "id": "earthquakes",
+        "name": "USGS Earthquake Hazards Program",
+        "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson",
+        "coverage": "Selected M2.5+ earthquakes from the time-limited USGS feed; NOT a global census.",
+        "asOf": "2026-12-26T07:11:49.000Z",
+        "lagMinutes": 0,
+        "mode": "USGS_VERIFIED_GEOJSON",
+        "verifiedSelectedFacts": 8,
+        "limitations": "Largest eight eligible verified events, not total daily global earthquakes."
+      },
+      {
+        "id": "storms",
+        "name": "NOAA National Hurricane Center",
+        "url": "https://www.nhc.noaa.gov/",
+        "coverage": "NHC tropical cyclone advisories only; not all global ocean basins.",
+        "asOf": "2026-12-26T07:12:38.407Z",
+        "lagMinutes": 0,
+        "mode": "NOAA_NHC_ADVISORY",
+        "verifiedSelectedFacts": 0
+      },
+      {
+        "id": "wildfires",
+        "name": "NASA FIRMS / GDACS / NASA EONET",
+        "url": "https://firms.modaps.eosdis.nasa.gov/",
+        "coverage": "VIIRS thermal detections or reported incidents depending on available mode; NOT confirmed worldwide fire counts.",
+        "asOf": "2026-12-26T07:12:38.478Z",
+        "lagMinutes": 0,
+        "mode": "incident-report",
+        "verifiedSelectedFacts": 0,
+        "limitations": "Incident reporting; not instrument measurements."
+      }
+    ],
+    "unavailableSources": [
+      "aurora"
+    ],
+    "coverageNote": "Selected verified source observations and reports, not a full global census. Times are UTC.",
+    "quality": {
+      "facts": 8,
+      "independentSources": 1,
+      "enoughForDraft": true,
+      "eligibleForEditorialReview": false,
+      "indexApproved": false,
+      "reasons": [
+        "insufficient-independent-source-diversity"
+      ]
+    }
+  },
+  "disclosure": "All observation, model, forecast and render timestamps are distinct. This draft is NOT a globally exhaustive daily Earth census."
+}
