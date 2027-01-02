@@ -1,0 +1,195 @@
+{
+  "format": "CUPOLA_DAILY_EDITORIAL_DRAFT_V1",
+  "day": "2027-01-01",
+  "routeCandidate": "/earth/daily/2027-01-01",
+  "pageStatus": "DRAFT_ONLY",
+  "indexApproved": false,
+  "publishApprovedAt": null,
+  "screenshotManifestKey": null,
+  "editorial": {
+    "narrative": null,
+    "modelUsed": null,
+    "editorialStatus": "source-incomplete",
+    "reviewRequired": true,
+    "reason": "requires at least five dated facts from two independent source feeds"
+  },
+  "ledger": {
+    "schemaVersion": 1,
+    "day": "2027-01-01",
+    "periodStart": "2027-01-01T00:00:00.000Z",
+    "periodEndExclusive": "2027-01-02T00:00:00.000Z",
+    "compiledAt": "2027-01-02T07:41:17.279Z",
+    "digest": "16bd5151d483917ebcf0f1efae72af271c52319dae31fd7a0ae26595745357ad",
+    "origin": "https://cupola.earth",
+    "title": "Earth on January 1, 2027",
+    "facts": [
+      {
+        "id": "usgs:us7000u9qy",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2027-01-01T08:21:52.777Z",
+        "headline": "M4.6 earthquake — 257 km WNW of Houma, Tonga",
+        "explanation": "USGS reported a magnitude 4.6 earthquake at 2027-01-01T08:21:52.777Z with a reported depth of 483.2 km.",
+        "latitude": -20.3165,
+        "longitude": -177.6007,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qy",
+        "measurements": {
+          "magnitude": 4.6,
+          "depthKm": 483.218
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u9sx",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2027-01-01T19:43:41.417Z",
+        "headline": "M4.5 earthquake — 92 km SE of Vilyuchinsk, Russia",
+        "explanation": "USGS reported a magnitude 4.5 earthquake at 2027-01-01T19:43:41.417Z with a reported depth of 74.5 km.",
+        "latitude": 52.2598,
+        "longitude": 159.2178,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sx",
+        "measurements": {
+          "magnitude": 4.5,
+          "depthKm": 74.549
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u9sy",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2027-01-01T19:55:14.614Z",
+        "headline": "M4.5 earthquake — 9 km N of Coihueco, Chile",
+        "explanation": "USGS reported a magnitude 4.5 earthquake at 2027-01-01T19:55:14.614Z with a reported depth of 82.2 km.",
+        "latitude": -36.5458,
+        "longitude": -71.8433,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sy",
+        "measurements": {
+          "magnitude": 4.5,
+          "depthKm": 82.156
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u9t0",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2027-01-01T20:35:32.406Z",
+        "headline": "M5.2 earthquake — 117 km SSE of Pangai, Tonga",
+        "explanation": "USGS reported a magnitude 5.2 earthquake at 2027-01-01T20:35:32.406Z with a reported depth of 10.0 km.",
+        "latitude": -20.7776,
+        "longitude": -173.8909,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t0",
+        "measurements": {
+          "magnitude": 5.2,
+          "depthKm": 10
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u9t8",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2027-01-01T21:16:51.422Z",
+        "headline": "M4.5 earthquake — 8 km SSE of Piedecuesta, Colombia",
+        "explanation": "USGS reported a magnitude 4.5 earthquake at 2027-01-01T21:16:51.422Z with a reported depth of 142.3 km.",
+        "latitude": 6.9137,
+        "longitude": -73.0178,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t8",
+        "measurements": {
+          "magnitude": 4.5,
+          "depthKm": 142.272
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u9td",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2027-01-01T21:47:52.440Z",
+        "headline": "M4.9 earthquake — 202 km NW of Oula Xiuma, China",
+        "explanation": "USGS reported a magnitude 4.9 earthquake at 2027-01-01T21:47:52.440Z with a reported depth of 10.0 km.",
+        "latitude": 35.4575,
+        "longitude": 99.4624,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9td",
+        "measurements": {
+          "magnitude": 4.9,
+          "depthKm": 10
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u9tn",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2027-01-01T22:43:33.385Z",
+        "headline": "M5.4 earthquake — 80 km WNW of Kirakira, Solomon Islands",
+        "explanation": "USGS reported a magnitude 5.4 earthquake at 2027-01-01T22:43:33.385Z with a reported depth of 48.9 km.",
+        "latitude": -10.2383,
+        "longitude": 161.2215,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tn",
+        "measurements": {
+          "magnitude": 5.4,
+          "depthKm": 48.88
+        },
+        "dataMode": "observed"
+      },
+      {
+        "id": "usgs:us7000u9tz",
+        "kind": "earthquake",
+        "source": "earthquakes",
+        "occurredAt": "2027-01-01T23:45:11.201Z",
+        "headline": "M4.9 earthquake — 19 km NNE of Nanxi, China",
+        "explanation": "USGS reported a magnitude 4.9 earthquake at 2027-01-01T23:45:11.201Z with a reported depth of 10.0 km.",
+        "latitude": 28.9925,
+        "longitude": 105.0858,
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tz",
+        "measurements": {
+          "magnitude": 4.9,
+          "depthKm": 10
+        },
+        "dataMode": "observed"
+      }
+    ],
+    "sources": [
+      {
+        "id": "earthquakes",
+        "name": "USGS Earthquake Hazards Program",
+        "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson",
+        "coverage": "Selected M2.5+ earthquakes from the time-limited USGS feed; NOT a global census.",
+        "asOf": "2027-01-02T07:40:45.000Z",
+        "lagMinutes": 0,
+        "mode": "USGS_VERIFIED_GEOJSON",
+        "verifiedSelectedFacts": 8,
+        "limitations": "Largest eight eligible verified events, not total daily global earthquakes."
+      },
+      {
+        "id": "storms",
+        "name": "NOAA National Hurricane Center",
+        "url": "https://www.nhc.noaa.gov/",
+        "coverage": "NHC tropical cyclone advisories only; not all global ocean basins.",
+        "asOf": "2027-01-02T07:41:18.671Z",
+        "lagMinutes": 0,
+        "mode": "NOAA_NHC_ADVISORY",
+        "verifiedSelectedFacts": 0
+      }
+    ],
+    "unavailableSources": [
+      "wildfires",
+      "aurora"
+    ],
+    "coverageNote": "Selected verified source observations and reports, not a full global census. Times are UTC.",
+    "quality": {
+      "facts": 8,
+      "independentSources": 1,
+      "enoughForDraft": true,
+      "eligibleForEditorialReview": false,
+      "indexApproved": false,
+      "reasons": [
+        "insufficient-independent-source-diversity"
+      ]
+    }
+  },
+  "disclosure": "All observation, model, forecast and render timestamps are distinct. This draft is NOT a globally exhaustive daily Earth census."
+}
